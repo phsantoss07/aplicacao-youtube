@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumir API YouTube</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Salvar Vídeo do YouTube</h1>
+        <p>Insira o ID único do vídeo (ex: dQw4w9WgXcQ)</p>
+
+        <div class="form-group">
+            <input type="text" id="youtubeId" placeholder="ID do YouTube (Exemplo: dQw4w9WgXcQ)">
+            <button id="submitButton">Salvar na Base de Dados</button>
+        </div>
+
+        <div id="loading" class="hidden">Carregando...</div>
+        
+        <div id="result" class="hidden">
+            <h2>Resultado da API:</h2>
+            <p id="message"></p>
+            <div id="video-details"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
